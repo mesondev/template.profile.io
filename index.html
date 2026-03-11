@@ -6,26 +6,14 @@
   <title>Portofolio Kampus - Meson Wakerkwa</title>
   <!-- koneksi css -->
   <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="icon" href="assets/picture/images profile.jpg" type="image/x-icon">
+
 </head>
-<style>
-    .pas-foto {
-      width: 310px;
-      height: 300px;
-      border-radius: 10px;
-      object-fit: cover;
-      margin-top: 20px;
-      justify-content: center;
-      display: flex;
-    }
-</style>
 <body>
   <section id="authScreen" class="screen auth-shell">
     <div class="auth-hero">
       <span class="hero-badge">Portofolio Kampus Modern</span>
       <h1>Selamat datang di dashboard akademik Meson Wakerkwa</h1>
-      <img src="assets/picture/images pas foto.jpg" class="pas-foto">
-      <p>Website ini menampilkan portfolio kampus dalam bentuk aplikasi dashboard modern yang responsif, lengkap dengan profil.</p>
+      <p>Website ini menampilkan portfolio kampus dalam bentuk aplikasi dashboard modern yang responsif, lengkap dengan profil, perwalian, jadwal kuliah, organisasi, proyek, aktivitas kampus, dan grafik interaktif.</p>
       <div class="auth-points">
         <div class="auth-point">
           <strong>👤 Profil Lengkap</strong>
@@ -63,14 +51,14 @@
         <form id="loginForm" class="form-grid">
           <div class="input-group">
             <label for="loginName">Name / NIM</label>
-            <input id="loginName" type="text" placeholder="Masukkan NIM" value="" />
+            <input id="loginName" type="text" placeholder="Masukkan NIM" value="220401048" />
           </div>
           <div class="input-group">
             <label for="loginPassword">Password</label>
-            <input id="loginPassword" type="password" placeholder="Masukkan password" value="" />
+            <input id="loginPassword" type="password" placeholder="Masukkan password" value="20030505" />
           </div>
-          <button type="submit" class="auth-submit">Masuk ke Dashboard</button>
-          <div class="auth-note">Gunakan akun demo: <strong>Name/NIM:</strong> 220401048 dan <strong>Password:</strong> 20030505</div>
+          <button type="submit" class="auth-submit">Login</button>
+          <!-- <div class="auth-note">Gunakan akun demo: <strong>Name/NIM:</strong> 220401048 dan <strong>Password:</strong> 20030505</div> -->
         </form>
 
         <form id="registerForm" class="form-grid hidden">
@@ -101,7 +89,8 @@
     <div class="app">
       <aside class="sidebar">
         <div class="brand">
-          <div class="brand-badge">MW</div>
+          <img src="assets/picture/images pas foto.jpg" class="brand-badge">
+          <!-- <div class="brand-badge">MW</div> -->
           <div>
             <h1>Dashboard Portofolio</h1>
             <p>Meson Wakerkwa</p>
@@ -144,14 +133,14 @@
 
         <section class="hero" id="profile">
           <div class="card profile-card">
+            <img src="assets/picture/images pas foto.jpg" class="avatar">
             <!-- <div class="avatar">M</div> -->
-             <img src="assets/picture/images pas foto.jpg" class="avatar">
             <div class="profile-meta">
               <h3>Meson Wakerkwa</h3>
               <p><strong>NIM:</strong> 220401048</p>
               <p><strong>Program Studi:</strong> Sistem Informasi</p>
               <p><strong>Fakultas:</strong> Ilmu Komputer</p>
-              <p><strong>Universitas:</strong> Universitas Doktor husni Ingratubun</p>
+              <p><strong>Universitas:</strong> Kampus Digital Nusantara</p>
               <p><strong>Deskripsi:</strong> Mahasiswa aktif yang memiliki minat besar pada pengembangan web, dashboard sistem, analisis data akademik, organisasi kampus, dan inovasi digital.</p>
               <div class="tags">
                 <span class="tag">Dashboard UI</span>
@@ -292,6 +281,7 @@
           </div>
         </section>
 
+        <!-- halaman perwalian  -->
         <section class="card" id="perwalian">
           <div class="section-head">
             <div>
@@ -428,16 +418,13 @@
           </div>
         </section>
 
-        <p class="footer-note">© 2026 Portofolio Kampus - Meson Wakerkwa</p>
+        <p class="footer-note">© 2026 Portofolio Kampus - Meson Wakerkwa | Dibuat dengan HTML, CSS, dan JavaScript</p>
       </main>
     </div>
   </section>
 
-  <!-- <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> -->
-  <!-- <script src="..assets/js/javascript.js"></script> -->
-
-  <!-- koneksi javascript -->
-     <script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
     const defaultAccount = {
       name: '220401048',
       password: '20030505'
@@ -757,6 +744,5 @@
       });
     });
   </script>
-
 </body>
 </html>
